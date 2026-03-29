@@ -9,9 +9,8 @@
 
 I'm Charles Edeki — a data analyst and industrial chemist with hands-on experience in Python, SQL, Excel, and Power BI. I've worked in analytics, SQL consulting, and R&D. Now I'm going deeper: building the engineering skills to design, build, and maintain data infrastructure at scale.
 
-**Background:** Data analytics · Industrial chemistry · Freelance data work  
-**Location:** Abuja, Nigeria  
-**Goal:** Job-ready data engineer by Q1 2027  
+**Background:** Data analytics · Industrial chemistry · Freelance data work
+**Goal:** Job-ready data engineer by Q1 2027
 **Timeline:** 12-month structured roadmap · 5–10 hours/week
 
 ---
